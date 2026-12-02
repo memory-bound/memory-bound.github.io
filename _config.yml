@@ -2,6 +2,7 @@ title: memory-bound
 description: AI, ML, and DL learnings and notes.
 baseurl: ""
 url: "https://memory-bound.github.io"
+avatar: "" # Set e.g. /assets/images/avatar.jpg to replace the circular placeholder icon
 
 markdown: kramdown
 permalink: /posts/:title/

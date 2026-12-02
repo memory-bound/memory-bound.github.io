@@ -30,6 +30,10 @@ Write your blog post content here in Markdown...
 ![Diagram Description]({{ '/assets/images/mmm/diagram.png' | relative_url }})
 ```
 
+### 3. Setting a Display Image
+1. Save your profile image in `assets/images/` (e.g. `assets/images/avatar.jpg`).
+2. Set `avatar: /assets/images/avatar.jpg` in `_config.yml`.
+
 ---
 
 ## Publishing to the Web

@@ -7,15 +7,13 @@
   --code-bg: #f6f8fa;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg-color: #121212;
-    --text-color: #e0e0e0;
-    --text-muted: #9e9e9e;
-    --link-color: #8ab4f8;
-    --border-color: #2d2d2d;
-    --code-bg: #1e1e1e;
-  }
+[data-theme="dark"] {
+  --bg-color: #121212;
+  --text-color: #e0e0e0;
+  --text-muted: #9e9e9e;
+  --link-color: #8ab4f8;
+  --border-color: #2d2d2d;
+  --code-bg: #1e1e1e;
 }
 
 * {
@@ -48,23 +46,93 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 0.75rem;
+}
+
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: var(--text-color);
+}
+
+.site-brand:hover {
+  text-decoration: none;
+}
+
+.avatar,
+.avatar-placeholder {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.avatar {
+  object-fit: cover;
+  margin: 0;
+  display: block;
+}
+
+.avatar-placeholder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--code-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
 }
 
 .site-title {
   font-size: 1.25rem;
   font-weight: 700;
-  text-decoration: none;
   color: var(--text-color);
 }
 
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+}
+
 .nav-links a {
-  margin-left: 1.25rem;
   text-decoration: none;
   color: var(--text-muted);
 }
 
 .nav-links a:hover {
   color: var(--text-color);
+}
+
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 0.35rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-toggle:hover {
+  color: var(--text-color);
+  border-color: var(--text-muted);
+}
+
+.theme-toggle .icon-sun {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
 }
 
 /* Typography & Links */
